@@ -3,21 +3,22 @@
 Développeur full stack. Applications web, API et projets interactifs, avec un intérêt particulier pour la
 modernisation d’existant, l’architecture maintenable et le prototypage.
 
-[Portfolio](https://renaudmeynadier.com) · [Jouer à Orders & Disorder](https://orders-disorder.vercel.app/)
+[Portfolio](https://renaudmeynadier.com) · [Jouer à Orders & Disorder](https://orders-disorder.com/)
 
 ## Projet phare : Orders & Disorder
 
-<a href="https://orders-disorder.vercel.app/"><img src="assets/orders-disorder.jpg" alt="Orders & Disorder : affiche du jeu" width="720"></a>
+<a href="https://orders-disorder.com/"><img src="assets/orders-disorder.jpg" alt="Orders & Disorder : affiche du jeu" width="720"></a>
 
 Jeu de stratégie tactique au tour par tour, jouable dans le navigateur et conçu d’abord pour le téléphone.
 Capturer des villes, tenir des ponts, produire une armée et prendre le QG adverse.
 
-- 13 opérations, du tutoriel guidé aux batailles combinées terre, air et mer
-- Plusieurs modes de victoire, IA en trois difficultés, deux joueurs sur le même appareil
-- Atelier de cartes, sauvegarde locale avec export et import, français et anglais
-- Moteur de règles sans DOM, tests automatisés et recettes navigateur en CI
+- 30 opérations, du tutoriel guidé aux grandes batailles terre, air et mer, et un mode histoire
+- Dix commandants, 24 unités et neuf façons de gagner
+- Contre l’IA en trois difficultés, ou à deux, sur le même appareil ou à distance
+- Atelier de cartes, sauvegarde locale et compte facultatif, en cinq langues
+- Moteur de règles sans DOM, plus de 2 000 tests automatisés et des recettes navigateur
 
-`Phaser` `JavaScript` `Responsive` `CI/CD` · **[Jouer](https://orders-disorder.vercel.app/)**
+`Phaser` `JavaScript` `Responsive` `CI/CD` · **[Jouer](https://orders-disorder.com/)**
 
 ## Autres projets personnels
 
