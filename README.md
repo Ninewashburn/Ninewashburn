@@ -26,12 +26,13 @@ Capturer des villes, tenir des ponts, produire une armée et prendre le QG adver
 
 | Projet | Description | Stack |
 | --- | --- | --- |
+| [CV Forge](https://github.com/Ninewashburn/Cv-Forge) | Adapter son CV à une offre sans rien inventer, en local | Angular · FastAPI · SQLite |
 | [Slay The Spreadsheet](https://github.com/Ninewashburn/Slay-The-Spreadsheet) | Deckbuilding roguelike autour de la recherche d’emploi | TypeScript · moteur déterministe |
 | [Storyboard](https://github.com/Ninewashburn/Storyboard) | Prototype de storyboard assisté par IA : cadrage et mise en scène avant génération | Python · 3D · IA générative |
 | [Bagni-Plage](https://github.com/Ninewashburn/Bagni-Plage) | Réservation d’emplacements de plage | Java · Spring Boot · Angular · PostgreSQL |
 | [Dora Dashboard](https://github.com/Ninewashburn/Dora-Dashboard) | Visualisation des métriques DORA | Angular · FastAPI · Python |
 | [Nîmes’Alerie](https://github.com/Ninewashburn/Nimes-Alerie) | E-commerce : catalogue, panier, commandes et back-office | Angular · Symfony · API Platform |
-| [Security-Base](https://github.com/Ninewashburn/Security-Base) | Gestion d’incidents avec rôles, tableaux de bord et traçabilité | Laravel · Angular · PostgreSQL |
+| [Security-Base](https://github.com/Ninewashburn/Security-Base) | Gestion d’incidents avec rôles, tableaux de bord et traçabilité | Laravel · Angular · MariaDB |
 
 ## Stack
 
